@@ -35,7 +35,7 @@ export function sample() {
 }
 
 export function moveTask(task, status, sprintId) {
-  return { ...task, status, sprintId: status === "backlog" ? "" : sprintId };
+  return { ...task, status, sprintId };
 }
 
 export function withoutSprint(data, id) {
